@@ -1,0 +1,118 @@
+{
+  "id": "rigging-class-triggers",
+  "title": "Rigging plan class triggers: thresholds that set the minimum plan class",
+  "description": "Each row is one condition the BuildRight Rigging Plan Generator checks and the minimum plan class it forces. The highest class from all triggers applies.",
+  "publisher": "BuildRight Academy",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "cite_as": "BuildRight Academy, Open Data (https://buildrightacademy.us/open-data), CC BY 4.0",
+  "source": "BuildRight Rigging Plan Generator (src/lib/rigging/planClass.ts).",
+  "modified": "2026-12-18",
+  "columns": [
+    {
+      "key": "trigger",
+      "description": "Condition"
+    },
+    {
+      "key": "threshold",
+      "description": "Numeric threshold (empty = condition is yes/no)"
+    },
+    {
+      "key": "unit",
+      "description": "Unit of the threshold"
+    },
+    {
+      "key": "minimum_class",
+      "description": "Minimum plan class forced by the condition"
+    },
+    {
+      "key": "note",
+      "description": "Scope of the data"
+    }
+  ],
+  "rows": [
+    {
+      "trigger": "Gross lift load, rigging attached to structure: not above this value stays Class II",
+      "threshold": 500,
+      "unit": "lb",
+      "minimum_class": "II",
+      "note": "Criteria as implemented in the BuildRight Rigging Plan Generator, consistent with published summaries of ANSI/ASSP A10.48-2023; the standards themselves are paid documents — verify against your edition. Not engineering advice."
+    },
+    {
+      "trigger": "Gross lift load, rigging attached to structure: above 500 lb up to this value is Class III",
+      "threshold": 2000,
+      "unit": "lb",
+      "minimum_class": "III",
+      "note": "Criteria as implemented in the BuildRight Rigging Plan Generator, consistent with published summaries of ANSI/ASSP A10.48-2023; the standards themselves are paid documents — verify against your edition. Not engineering advice."
+    },
+    {
+      "trigger": "Gross lift load, rigging attached to structure: above this value",
+      "threshold": 2000,
+      "unit": "lb",
+      "minimum_class": "IV",
+      "note": "Criteria as implemented in the BuildRight Rigging Plan Generator, consistent with published summaries of ANSI/ASSP A10.48-2023; the standards themselves are paid documents — verify against your edition. Not engineering advice."
+    },
+    {
+      "trigger": "Hoisting with a lifting device not supported by the structure (mobile crane, telehandler), any load",
+      "threshold": null,
+      "unit": "",
+      "minimum_class": "III",
+      "note": "Criteria as implemented in the BuildRight Rigging Plan Generator, consistent with published summaries of ANSI/ASSP A10.48-2023; the standards themselves are paid documents — verify against your edition. Not engineering advice."
+    },
+    {
+      "trigger": "Lightweight hoisting with a manufacturer-rated antenna lifting device away from the primary structure",
+      "threshold": null,
+      "unit": "",
+      "minimum_class": "III",
+      "note": "Criteria as implemented in the BuildRight Rigging Plan Generator, consistent with published summaries of ANSI/ASSP A10.48-2023; the standards themselves are paid documents — verify against your edition. Not engineering advice."
+    },
+    {
+      "trigger": "Straight-tag lift: vertical load position angle over this value, any load",
+      "threshold": 10,
+      "unit": "degrees from vertical",
+      "minimum_class": "IV",
+      "note": "Criteria as implemented in the BuildRight Rigging Plan Generator, consistent with published summaries of ANSI/ASSP A10.48-2023; the standards themselves are paid documents — verify against your edition. Not engineering advice."
+    },
+    {
+      "trigger": "Straight-tag lift: horizontal tag angle over this value, any load",
+      "threshold": 70,
+      "unit": "degrees to horizontal",
+      "minimum_class": "IV",
+      "note": "Criteria as implemented in the BuildRight Rigging Plan Generator, consistent with published summaries of ANSI/ASSP A10.48-2023; the standards themselves are paid documents — verify against your edition. Not engineering advice."
+    },
+    {
+      "trigger": "Top block on a gin pole, any load",
+      "threshold": null,
+      "unit": "",
+      "minimum_class": "IV",
+      "note": "Criteria as implemented in the BuildRight Rigging Plan Generator, consistent with published summaries of ANSI/ASSP A10.48-2023; the standards themselves are paid documents — verify against your edition. Not engineering advice."
+    },
+    {
+      "trigger": "Rigging attachment point is not a leg panel point, a pole shaft or a manufacturer-rated antenna lifting device",
+      "threshold": null,
+      "unit": "",
+      "minimum_class": "IV",
+      "note": "Criteria as implemented in the BuildRight Rigging Plan Generator, consistent with published summaries of ANSI/ASSP A10.48-2023; the standards themselves are paid documents — verify against your edition. Not engineering advice."
+    },
+    {
+      "trigger": "Removal, replacement or modification of structural members",
+      "threshold": null,
+      "unit": "",
+      "minimum_class": "IV",
+      "note": "Criteria as implemented in the BuildRight Rigging Plan Generator, consistent with published summaries of ANSI/ASSP A10.48-2023; the standards themselves are paid documents — verify against your edition. Not engineering advice."
+    },
+    {
+      "trigger": "Construction affects strength or stability of the structure or its foundation",
+      "threshold": null,
+      "unit": "",
+      "minimum_class": "IV",
+      "note": "Criteria as implemented in the BuildRight Rigging Plan Generator, consistent with published summaries of ANSI/ASSP A10.48-2023; the standards themselves are paid documents — verify against your edition. Not engineering advice."
+    },
+    {
+      "trigger": "Identified as a special engineering lift",
+      "threshold": null,
+      "unit": "",
+      "minimum_class": "IV",
+      "note": "Criteria as implemented in the BuildRight Rigging Plan Generator, consistent with published summaries of ANSI/ASSP A10.48-2023; the standards themselves are paid documents — verify against your edition. Not engineering advice."
+    }
+  ]
+}

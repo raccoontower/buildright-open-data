@@ -1,0 +1,286 @@
+{
+  "id": "osha-requirements",
+  "title": "OSHA numeric requirements for work at height, ladders, scaffolds, trenches and crane power-line clearance (29 CFR 1926)",
+  "description": "Numeric and training requirements with the exact 29 CFR paragraph, checked against the eCFR text current as of 2026-12-16. Construction standards (Part 1926). Not legal advice: state plans and later amendments may differ.",
+  "publisher": "BuildRight Academy",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "cite_as": "BuildRight Academy, Open Data (https://buildrightacademy.us/open-data), CC BY 4.0",
+  "source": "eCFR, Title 29 Parts 1926 (subparts M, L, X, P, CC).",
+  "modified": "2026-12-18",
+  "columns": [
+    {
+      "key": "topic",
+      "description": "Subject area"
+    },
+    {
+      "key": "citation",
+      "description": "Exact 29 CFR paragraph"
+    },
+    {
+      "key": "requirement",
+      "description": "What the paragraph requires, paraphrased"
+    },
+    {
+      "key": "value",
+      "description": "Numeric value (empty = requirement has no number)"
+    },
+    {
+      "key": "unit",
+      "description": "Unit of the value"
+    },
+    {
+      "key": "applies_to",
+      "description": "Scope"
+    },
+    {
+      "key": "source_url",
+      "description": "eCFR section"
+    },
+    {
+      "key": "verified_against",
+      "description": "Edition checked"
+    }
+  ],
+  "rows": [
+    {
+      "topic": "Fall protection",
+      "citation": "29 CFR 1926.501(b)(1)",
+      "requirement": "Employee on a walking/working surface with an unprotected side or edge at or above this height above a lower level must be protected by guardrail, safety net or personal fall arrest systems",
+      "value": 6,
+      "unit": "ft",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.501",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Fall protection",
+      "citation": "29 CFR 1926.502(b)(1)",
+      "requirement": "Top edge height of guardrail top rail (plus or minus 3 in)",
+      "value": 42,
+      "unit": "in",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.502",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Fall protection",
+      "citation": "29 CFR 1926.502(d)(15)",
+      "requirement": "Personal fall arrest anchorage must support at least this load per employee attached (or be designed with a safety factor of at least two under supervision of a qualified person)",
+      "value": 5000,
+      "unit": "lb",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.502",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Fall protection",
+      "citation": "29 CFR 1926.502(d)(16)(ii)",
+      "requirement": "Maximum arresting force on employee with a body harness",
+      "value": 1800,
+      "unit": "lb",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.502",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Fall protection",
+      "citation": "29 CFR 1926.502(d)(16)(iii)",
+      "requirement": "Maximum free fall distance for a personal fall arrest system",
+      "value": 6,
+      "unit": "ft",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.502",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Fall protection",
+      "citation": "29 CFR 1926.502(d)(16)(iv)",
+      "requirement": "Maximum deceleration distance to bring employee to a complete stop",
+      "value": 3.5,
+      "unit": "ft",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.502",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Fall protection",
+      "citation": "29 CFR 1926.502(d)(20)",
+      "requirement": "Employer must provide for prompt rescue after a fall or assure employees can rescue themselves",
+      "value": null,
+      "unit": "",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.502",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Fall protection",
+      "citation": "29 CFR 1926.502(d)(21)",
+      "requirement": "Personal fall arrest systems must be inspected before each use for wear, damage and deterioration; defective components removed from service",
+      "value": null,
+      "unit": "",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.502",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Fall protection",
+      "citation": "29 CFR 1926.503(a)(1)",
+      "requirement": "Employer must provide a training program for each employee who might be exposed to fall hazards",
+      "value": null,
+      "unit": "",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.503",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Scaffolds",
+      "citation": "29 CFR 1926.451(g)(1)",
+      "requirement": "Each employee on a scaffold more than this height above a lower level must be protected from falling",
+      "value": 10,
+      "unit": "ft",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.451",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Scaffolds",
+      "citation": "29 CFR 1926.454(a)",
+      "requirement": "Each employee working on a scaffold must be trained by a person qualified in the subject matter to recognize scaffold hazards and control them",
+      "value": null,
+      "unit": "",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.454",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Ladders",
+      "citation": "29 CFR 1926.1053(b)(1)",
+      "requirement": "Portable ladder side rails must extend at least this far above the upper landing surface (or be secured at the top with a grasping device provided)",
+      "value": 3,
+      "unit": "ft",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.1053",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Ladders",
+      "citation": "29 CFR 1926.1053(b)(5)(i)",
+      "requirement": "Non-self-supporting ladder angle: horizontal distance from top support to foot is approximately this fraction of the ladder working length",
+      "value": 0.25,
+      "unit": "ratio of working length (1:4)",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.1053",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Ladders",
+      "citation": "29 CFR 1926.1060(a)",
+      "requirement": "Employer must provide a training program, by a competent person, for each employee using ladders and stairways",
+      "value": null,
+      "unit": "",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.1060",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Excavations",
+      "citation": "29 CFR 1926.652(a)(1)(ii)",
+      "requirement": "Protective system against cave-ins required unless in stable rock or the excavation is shallower than this depth and a competent person finds no indication of potential cave-in",
+      "value": 5,
+      "unit": "ft",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.652",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Excavations",
+      "citation": "29 CFR 1926.651(c)(2)",
+      "requirement": "Trench excavations at least this deep need a stairway, ladder, ramp or other safe means of egress",
+      "value": 4,
+      "unit": "ft",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.651",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Excavations",
+      "citation": "29 CFR 1926.651(c)(2)",
+      "requirement": "Maximum lateral travel to the means of egress in a trench",
+      "value": 25,
+      "unit": "ft",
+      "applies_to": "Construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.651",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Cranes and power lines",
+      "citation": "29 CFR 1926.1408(a)(2)(ii)",
+      "requirement": "Option 2: no part of equipment, load line or load (incl. rigging) may get closer than this to the power line (power lines up to 350 kV)",
+      "value": 20,
+      "unit": "ft",
+      "applies_to": "Cranes and derricks in construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.1408",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Cranes and power lines",
+      "citation": "29 CFR 1926.1408, Table A",
+      "requirement": "Minimum clearance distance from a power line, nominal voltage up to 50 kV (Option 3, Table A clearance)",
+      "value": 10,
+      "unit": "ft",
+      "applies_to": "Cranes and derricks in construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.1408",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Cranes and power lines",
+      "citation": "29 CFR 1926.1408, Table A",
+      "requirement": "Minimum clearance distance from a power line, nominal voltage over 50 to 200 kV (Option 3, Table A clearance)",
+      "value": 15,
+      "unit": "ft",
+      "applies_to": "Cranes and derricks in construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.1408",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Cranes and power lines",
+      "citation": "29 CFR 1926.1408, Table A",
+      "requirement": "Minimum clearance distance from a power line, nominal voltage over 200 to 350 kV (Option 3, Table A clearance)",
+      "value": 20,
+      "unit": "ft",
+      "applies_to": "Cranes and derricks in construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.1408",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Cranes and power lines",
+      "citation": "29 CFR 1926.1408, Table A",
+      "requirement": "Minimum clearance distance from a power line, nominal voltage over 350 to 500 kV (Option 3, Table A clearance)",
+      "value": 25,
+      "unit": "ft",
+      "applies_to": "Cranes and derricks in construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.1408",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Cranes and power lines",
+      "citation": "29 CFR 1926.1408, Table A",
+      "requirement": "Minimum clearance distance from a power line, nominal voltage over 500 to 750 kV (Option 3, Table A clearance)",
+      "value": 35,
+      "unit": "ft",
+      "applies_to": "Cranes and derricks in construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.1408",
+      "verified_against": "eCFR as of 2026-12-16"
+    },
+    {
+      "topic": "Cranes and power lines",
+      "citation": "29 CFR 1926.1408, Table A",
+      "requirement": "Minimum clearance distance from a power line, nominal voltage over 750 to 1,000 kV (Option 3, Table A clearance)",
+      "value": 45,
+      "unit": "ft",
+      "applies_to": "Cranes and derricks in construction",
+      "source_url": "https://www.ecfr.gov/current/title-29/section-1926.1408",
+      "verified_against": "eCFR as of 2026-12-16"
+    }
+  ]
+}

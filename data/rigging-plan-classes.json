@@ -1,0 +1,69 @@
+{
+  "id": "rigging-plan-classes",
+  "title": "Tower rigging plan classes II / III / IV (ANSI/ASSP A10.48-2023) and who signs",
+  "description": "Construction plan classes for rigging on communication structures: gross-load limits, what pushes a lift into a higher class, who develops the plan and which signature lines a plan carries. Class I was removed by the 2023 revision and merged into Class II.",
+  "publisher": "BuildRight Academy",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "cite_as": "BuildRight Academy, Open Data (https://buildrightacademy.us/open-data), CC BY 4.0",
+  "source": "BuildRight Rigging Plan Generator (planClass.ts, plan.ts, PlanPdf.tsx); ANSI/ASSP A10.48-2023 and ANSI/TIA-322 methodology as referenced there.",
+  "modified": "2026-12-18",
+  "columns": [
+    {
+      "key": "plan_class",
+      "description": "Plan class (II, III, IV)"
+    },
+    {
+      "key": "gross_load_limit_lbs",
+      "description": "Gross lift load limit for the class when rigging is attached to the structure (empty = no upper limit)"
+    },
+    {
+      "key": "typical_scope",
+      "description": "What the class covers"
+    },
+    {
+      "key": "developed_by",
+      "description": "Who may develop / approve the plan"
+    },
+    {
+      "key": "signature_lines",
+      "description": "Signature lines on the plan (required)"
+    },
+    {
+      "key": "optional_signature_lines",
+      "description": "Signature lines when the project assigns the role"
+    },
+    {
+      "key": "note",
+      "description": "Scope of the data"
+    }
+  ],
+  "rows": [
+    {
+      "plan_class": "II",
+      "gross_load_limit_lbs": 500,
+      "typical_scope": "Gross lift load up to 500 lb, rigging attached to the structure, normal construction methods that do not affect structural integrity.",
+      "developed_by": "A competent person, or a qualified person working directly with the on-site competent person.",
+      "signature_lines": "Competent rigger",
+      "optional_signature_lines": "",
+      "note": "Criteria as implemented in the BuildRight Rigging Plan Generator, consistent with published summaries of ANSI/ASSP A10.48-2023; the standards themselves are paid documents — verify against your edition. Not engineering advice."
+    },
+    {
+      "plan_class": "III",
+      "gross_load_limit_lbs": 2000,
+      "typical_scope": "Gross lift load over 500 lb up to 2,000 lb with rigging attached to the structure; ANY hoist with a lifting device not supported by the structure (mobile crane, telehandler) regardless of weight; lightweight hoisting with a manufacturer-rated antenna lifting device away from the primary structure (Class III minimum).",
+      "developed_by": "A qualified person.",
+      "signature_lines": "Competent rigger; qualified person",
+      "optional_signature_lines": "Engineer of Record; supervising engineer",
+      "note": "Criteria as implemented in the BuildRight Rigging Plan Generator, consistent with published summaries of ANSI/ASSP A10.48-2023; the standards themselves are paid documents — verify against your edition. Not engineering advice."
+    },
+    {
+      "plan_class": "IV",
+      "gross_load_limit_lbs": null,
+      "typical_scope": "Gross load over 2,000 lb attached to the structure; gin pole lifts; removal, replacement or modification of structural members; work affecting strength or stability of the structure or foundation; special engineering lifts; straight-tag lifts with vertical load angle over 10 degrees or horizontal tag angle over 70 degrees; rigging attached to a point other than a leg panel point, pole shaft or manufacturer-rated antenna lifting device.",
+      "developed_by": "Requires review and signature by a qualified engineer (ANSI/TIA-322 methodology).",
+      "signature_lines": "Competent rigger; qualified person; qualified engineer",
+      "optional_signature_lines": "Engineer of Record; supervising engineer",
+      "note": "Criteria as implemented in the BuildRight Rigging Plan Generator, consistent with published summaries of ANSI/ASSP A10.48-2023; the standards themselves are paid documents — verify against your edition. Not engineering advice."
+    }
+  ]
+}

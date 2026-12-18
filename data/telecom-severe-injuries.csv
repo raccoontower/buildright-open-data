@@ -1,0 +1,42 @@
+dimension,value,cases,share_of_total_pct,note
+event_type,Falls to lower level,882,36.1,36% of all severe injuries
+event_type,Struck / caught by equipment or load,778,31.9,"rigging, hoists, shifting steel"
+event_type,Electrical exposure,204,8.4,incl. 84 cases above 220 V
+event_type,Environmental heat,123,5,brutally seasonal — see below
+event_type,Vehicle / roadway,63,2.6,getting to the site counts too
+event_type,Other,391,16,
+year,2015,265,10.9,
+year,2016,250,10.2,
+year,2017,233,9.5,
+year,2018,273,11.2,
+year,2019,276,11.3,
+year,2020,184,7.5,
+year,2021,172,7,
+year,2022,193,7.9,
+year,2023,215,8.8,
+year,2024,194,7.9,
+year,2025,186,7.6,2025 is partial (data through October)
+fall_height,Under 6 ft,85,,Falls with a recorded height (258 of 882)
+fall_height,6–10 ft,63,,Falls with a recorded height (258 of 882)
+fall_height,11–15 ft,54,,Falls with a recorded height (258 of 882)
+fall_height,16–20 ft,31,,Falls with a recorded height (258 of 882)
+fall_height,21–30 ft,11,,Falls with a recorded height (258 of 882)
+fall_height,Over 30 ft,14,,Falls with a recorded height (258 of 882)
+heat_month,Feb,1,,Environmental heat cases by month (months with no cases omitted)
+heat_month,Mar,1,,Environmental heat cases by month (months with no cases omitted)
+heat_month,Apr,2,,Environmental heat cases by month (months with no cases omitted)
+heat_month,May,7,,Environmental heat cases by month (months with no cases omitted)
+heat_month,Jun,26,,Environmental heat cases by month (months with no cases omitted)
+heat_month,Jul,56,,Environmental heat cases by month (months with no cases omitted)
+heat_month,Aug,21,,Environmental heat cases by month (months with no cases omitted)
+heat_month,Sep,9,,Environmental heat cases by month (months with no cases omitted)
+state,Texas,668,27.4,"Top 10 states, federal OSHA jurisdiction"
+state,Florida,262,10.7,"Top 10 states, federal OSHA jurisdiction"
+state,Pennsylvania,140,5.7,"Top 10 states, federal OSHA jurisdiction"
+state,New York,119,4.9,"Top 10 states, federal OSHA jurisdiction"
+state,Ohio,115,4.7,"Top 10 states, federal OSHA jurisdiction"
+state,Georgia,103,4.2,"Top 10 states, federal OSHA jurisdiction"
+state,Illinois,96,3.9,"Top 10 states, federal OSHA jurisdiction"
+state,Louisiana,90,3.7,"Top 10 states, federal OSHA jurisdiction"
+state,Colorado,90,3.7,"Top 10 states, federal OSHA jurisdiction"
+state,Oklahoma,80,3.3,"Top 10 states, federal OSHA jurisdiction"

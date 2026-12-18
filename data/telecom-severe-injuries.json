@@ -1,0 +1,321 @@
+{
+  "id": "telecom-severe-injuries",
+  "title": "Tower & telecom severe injuries, OSHA Severe Injury Reports 2015-2025 (2,441 cases)",
+  "description": "Counts of severe injuries (hospitalization or amputation) in telecom and communication-line construction: 2,441 cases in total, 2,180 hospitalized, 389 amputations, 496 involving fingers or hands. Long format: one row per dimension value.",
+  "publisher": "BuildRight Academy",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "cite_as": "BuildRight Academy, Open Data (https://buildrightacademy.us/open-data), CC BY 4.0",
+  "source": "BuildRight analysis of OSHA Severe Injury Reports (federal OSHA jurisdiction), NAICS 517 telecommunications + 2371 utility/communication-line construction, Jan 2015 - Oct 2025; 2,441 cases.",
+  "modified": "2026-12-18",
+  "columns": [
+    {
+      "key": "dimension",
+      "description": "event_type, year, fall_height, heat_month or state"
+    },
+    {
+      "key": "value",
+      "description": "Category label"
+    },
+    {
+      "key": "cases",
+      "description": "Number of severe-injury cases"
+    },
+    {
+      "key": "share_of_total_pct",
+      "description": "Share of all 2,441 cases, %, one decimal (empty for fall_height, heat_month, state)"
+    },
+    {
+      "key": "note",
+      "description": "Comment"
+    }
+  ],
+  "rows": [
+    {
+      "dimension": "event_type",
+      "value": "Falls to lower level",
+      "cases": 882,
+      "share_of_total_pct": 36.1,
+      "note": "36% of all severe injuries"
+    },
+    {
+      "dimension": "event_type",
+      "value": "Struck / caught by equipment or load",
+      "cases": 778,
+      "share_of_total_pct": 31.9,
+      "note": "rigging, hoists, shifting steel"
+    },
+    {
+      "dimension": "event_type",
+      "value": "Electrical exposure",
+      "cases": 204,
+      "share_of_total_pct": 8.4,
+      "note": "incl. 84 cases above 220 V"
+    },
+    {
+      "dimension": "event_type",
+      "value": "Environmental heat",
+      "cases": 123,
+      "share_of_total_pct": 5,
+      "note": "brutally seasonal — see below"
+    },
+    {
+      "dimension": "event_type",
+      "value": "Vehicle / roadway",
+      "cases": 63,
+      "share_of_total_pct": 2.6,
+      "note": "getting to the site counts too"
+    },
+    {
+      "dimension": "event_type",
+      "value": "Other",
+      "cases": 391,
+      "share_of_total_pct": 16,
+      "note": ""
+    },
+    {
+      "dimension": "year",
+      "value": "2015",
+      "cases": 265,
+      "share_of_total_pct": 10.9,
+      "note": ""
+    },
+    {
+      "dimension": "year",
+      "value": "2016",
+      "cases": 250,
+      "share_of_total_pct": 10.2,
+      "note": ""
+    },
+    {
+      "dimension": "year",
+      "value": "2017",
+      "cases": 233,
+      "share_of_total_pct": 9.5,
+      "note": ""
+    },
+    {
+      "dimension": "year",
+      "value": "2018",
+      "cases": 273,
+      "share_of_total_pct": 11.2,
+      "note": ""
+    },
+    {
+      "dimension": "year",
+      "value": "2019",
+      "cases": 276,
+      "share_of_total_pct": 11.3,
+      "note": ""
+    },
+    {
+      "dimension": "year",
+      "value": "2020",
+      "cases": 184,
+      "share_of_total_pct": 7.5,
+      "note": ""
+    },
+    {
+      "dimension": "year",
+      "value": "2021",
+      "cases": 172,
+      "share_of_total_pct": 7,
+      "note": ""
+    },
+    {
+      "dimension": "year",
+      "value": "2022",
+      "cases": 193,
+      "share_of_total_pct": 7.9,
+      "note": ""
+    },
+    {
+      "dimension": "year",
+      "value": "2023",
+      "cases": 215,
+      "share_of_total_pct": 8.8,
+      "note": ""
+    },
+    {
+      "dimension": "year",
+      "value": "2024",
+      "cases": 194,
+      "share_of_total_pct": 7.9,
+      "note": ""
+    },
+    {
+      "dimension": "year",
+      "value": "2025",
+      "cases": 186,
+      "share_of_total_pct": 7.6,
+      "note": "2025 is partial (data through October)"
+    },
+    {
+      "dimension": "fall_height",
+      "value": "Under 6 ft",
+      "cases": 85,
+      "share_of_total_pct": null,
+      "note": "Falls with a recorded height (258 of 882)"
+    },
+    {
+      "dimension": "fall_height",
+      "value": "6–10 ft",
+      "cases": 63,
+      "share_of_total_pct": null,
+      "note": "Falls with a recorded height (258 of 882)"
+    },
+    {
+      "dimension": "fall_height",
+      "value": "11–15 ft",
+      "cases": 54,
+      "share_of_total_pct": null,
+      "note": "Falls with a recorded height (258 of 882)"
+    },
+    {
+      "dimension": "fall_height",
+      "value": "16–20 ft",
+      "cases": 31,
+      "share_of_total_pct": null,
+      "note": "Falls with a recorded height (258 of 882)"
+    },
+    {
+      "dimension": "fall_height",
+      "value": "21–30 ft",
+      "cases": 11,
+      "share_of_total_pct": null,
+      "note": "Falls with a recorded height (258 of 882)"
+    },
+    {
+      "dimension": "fall_height",
+      "value": "Over 30 ft",
+      "cases": 14,
+      "share_of_total_pct": null,
+      "note": "Falls with a recorded height (258 of 882)"
+    },
+    {
+      "dimension": "heat_month",
+      "value": "Feb",
+      "cases": 1,
+      "share_of_total_pct": null,
+      "note": "Environmental heat cases by month (months with no cases omitted)"
+    },
+    {
+      "dimension": "heat_month",
+      "value": "Mar",
+      "cases": 1,
+      "share_of_total_pct": null,
+      "note": "Environmental heat cases by month (months with no cases omitted)"
+    },
+    {
+      "dimension": "heat_month",
+      "value": "Apr",
+      "cases": 2,
+      "share_of_total_pct": null,
+      "note": "Environmental heat cases by month (months with no cases omitted)"
+    },
+    {
+      "dimension": "heat_month",
+      "value": "May",
+      "cases": 7,
+      "share_of_total_pct": null,
+      "note": "Environmental heat cases by month (months with no cases omitted)"
+    },
+    {
+      "dimension": "heat_month",
+      "value": "Jun",
+      "cases": 26,
+      "share_of_total_pct": null,
+      "note": "Environmental heat cases by month (months with no cases omitted)"
+    },
+    {
+      "dimension": "heat_month",
+      "value": "Jul",
+      "cases": 56,
+      "share_of_total_pct": null,
+      "note": "Environmental heat cases by month (months with no cases omitted)"
+    },
+    {
+      "dimension": "heat_month",
+      "value": "Aug",
+      "cases": 21,
+      "share_of_total_pct": null,
+      "note": "Environmental heat cases by month (months with no cases omitted)"
+    },
+    {
+      "dimension": "heat_month",
+      "value": "Sep",
+      "cases": 9,
+      "share_of_total_pct": null,
+      "note": "Environmental heat cases by month (months with no cases omitted)"
+    },
+    {
+      "dimension": "state",
+      "value": "Texas",
+      "cases": 668,
+      "share_of_total_pct": 27.4,
+      "note": "Top 10 states, federal OSHA jurisdiction"
+    },
+    {
+      "dimension": "state",
+      "value": "Florida",
+      "cases": 262,
+      "share_of_total_pct": 10.7,
+      "note": "Top 10 states, federal OSHA jurisdiction"
+    },
+    {
+      "dimension": "state",
+      "value": "Pennsylvania",
+      "cases": 140,
+      "share_of_total_pct": 5.7,
+      "note": "Top 10 states, federal OSHA jurisdiction"
+    },
+    {
+      "dimension": "state",
+      "value": "New York",
+      "cases": 119,
+      "share_of_total_pct": 4.9,
+      "note": "Top 10 states, federal OSHA jurisdiction"
+    },
+    {
+      "dimension": "state",
+      "value": "Ohio",
+      "cases": 115,
+      "share_of_total_pct": 4.7,
+      "note": "Top 10 states, federal OSHA jurisdiction"
+    },
+    {
+      "dimension": "state",
+      "value": "Georgia",
+      "cases": 103,
+      "share_of_total_pct": 4.2,
+      "note": "Top 10 states, federal OSHA jurisdiction"
+    },
+    {
+      "dimension": "state",
+      "value": "Illinois",
+      "cases": 96,
+      "share_of_total_pct": 3.9,
+      "note": "Top 10 states, federal OSHA jurisdiction"
+    },
+    {
+      "dimension": "state",
+      "value": "Louisiana",
+      "cases": 90,
+      "share_of_total_pct": 3.7,
+      "note": "Top 10 states, federal OSHA jurisdiction"
+    },
+    {
+      "dimension": "state",
+      "value": "Colorado",
+      "cases": 90,
+      "share_of_total_pct": 3.7,
+      "note": "Top 10 states, federal OSHA jurisdiction"
+    },
+    {
+      "dimension": "state",
+      "value": "Oklahoma",
+      "cases": 80,
+      "share_of_total_pct": 3.3,
+      "note": "Top 10 states, federal OSHA jurisdiction"
+    }
+  ]
+}

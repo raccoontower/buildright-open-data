@@ -1,5 +1,7 @@
 # BuildRight Open Data
 
+[![mcptry](https://mcptry.com/badge/io.github.raccoontower/buildright)](https://mcptry.com/servers/io.github.raccoontower/buildright)
+
 Open, machine-readable reference tables from [BuildRight Academy](https://buildrightacademy.us) — online safety training for telecom tower and construction crews in the USA. Every table is available as CSV and JSON. Licensed **CC BY 4.0**: reuse freely with attribution.
 
 Live, always-current version with schema.org markup: **https://buildrightacademy.us/open-data**

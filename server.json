@@ -2,9 +2,17 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.raccoontower/buildright",
   "title": "BuildRight Academy",
-  "description": "Read-only MCP for BuildRight Academy: search OSHA-aligned safety courses and get purchase links, classify tower rigging plans (A10.48 class II/III/IV and signers), look up OSHA 29 CFR 1926 requirements, list free tools.",
+  "description": "OSHA safety course search, tower rigging plan class (A10.48), OSHA 1926 lookup.",
   "version": "1.0.0",
   "websiteUrl": "https://buildrightacademy.us/open-data#mcp",
-  "repository": { "url": "https://github.com/raccoontower/buildright-open-data", "source": "github" },
-  "remotes": [ { "type": "streamable-http", "url": "https://buildrightacademy.us/api/mcp" } ]
+  "repository": {
+    "url": "https://github.com/raccoontower/buildright-open-data",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://buildrightacademy.us/api/mcp"
+    }
+  ]
 }

@@ -16,6 +16,24 @@ Live, always-current version with schema.org markup: **https://buildrightacademy
 
 `data/all.json` holds all tables in one file. Column descriptions are inside every JSON file (`columns`).
 
+## MCP server for AI agents
+
+Agents can use BuildRight, not only cite it. Public, read-only MCP server (Streamable HTTP, no authentication, 60 requests/min per IP):
+
+    https://buildrightacademy.us/api/mcp
+
+    claude mcp add --transport http buildright https://buildrightacademy.us/api/mcp
+
+| Tool | What it does |
+|---|---|
+| `search_courses(query?, category?, language?, limit?)` | Live course catalog: price, hours, certificate validity, audience, URL |
+| `get_course(slug)` | Course details + the course page link where the user buys (the agent never pays) |
+| `rigging_plan_class(load_lb, lift_method, gin_pole?, structural_mod?, load_angle?, tag_angle?)` | Plan class II/III/IV and who signs, by the criteria of the Rigging Plan Generator; the full plan/PDF is built on the site after free registration |
+| `osha_requirement(topic)` | 29 CFR 1926 numeric/training requirements with paragraph numbers (same data as `osha-requirements`) |
+| `list_free_tools()` | Free tools, calculators, games, the Rigging Plan Generator |
+
+Server card: https://buildrightacademy.us/.well-known/mcp/server-card.json (`server.json` in this repo is the MCP Registry manifest, name `io.github.raccoontower/buildright`). Links returned by the tools carry `utm_source=ai-agent&utm_medium=mcp`. Rigging class output is a criteria check, not engineering advice: verify with your edition of ANSI/TIA-322 and ASSP A10.48.
+
 ## Provenance and caveats
 
 - **OSHA table**: each row cites the 29 CFR paragraph and was checked against the eCFR text current as of 2026-12-16. State plans and later amendments may differ. Not legal advice.

@@ -20,7 +20,7 @@ Live, always-current version with schema.org markup: **https://buildrightacademy
 
 ## MCP server for AI agents
 
-Agents can use BuildRight, not only cite it. Public, read-only MCP server (Streamable HTTP, no authentication, 60 requests/min per IP):
+Agents can use BuildRight, not only cite it. Public MCP server (Streamable HTTP, no authentication, 60 requests/min per IP). Reading is free; anything a person receives through an agent (a course, a full rigging plan or JSA) goes through payment or a free registration on the site:
 
     https://buildrightacademy.us/api/mcp
 
@@ -33,6 +33,9 @@ Agents can use BuildRight, not only cite it. Public, read-only MCP server (Strea
 | `rigging_plan_class(load_lb, lift_method, gin_pole?, structural_mod?, load_angle?, tag_angle?)` | Plan class II/III/IV and who signs, by the criteria of the Rigging Plan Generator; the full plan/PDF is built on the site after free registration |
 | `osha_requirement(topic)` | 29 CFR 1926 numeric/training requirements with paragraph numbers (same data as `osha-requirements`) |
 | `list_free_tools()` | Free tools, calculators, games, the Rigging Plan Generator |
+| `create_course_order(items:[{slug, seats}], email?, company?)` | Stripe Checkout link at the live site prices (seats 1-500, up to 10 lines; site volume discounts for team seats). Nothing is charged: the human pays on the link, access/seats are granted after payment |
+| `draft_rigging_plan(gross_load_lb, lift_method, ...)` | Plan class + summary and a `claim_url`; after free sign-in the inputs load into the Rigging Plan Generator (diagram, WLL checks, PDF). Draft link valid 30 days |
+| `draft_jsa(task_description, site_type?, equipment?, height_ft?, crew_size?)` | Template-based JSA preview (steps, hazards, OSHA refs); full JSA with controls, signatures and PDF at `claim_url` after free sign-in |
 
 Server card: https://buildrightacademy.us/.well-known/mcp/server-card.json (`server.json` in this repo is the MCP Registry manifest, name `io.github.raccoontower/buildright`). Links returned by the tools carry `utm_source=ai-agent&utm_medium=mcp`. Rigging class output is a criteria check, not engineering advice: verify with your edition of ANSI/TIA-322 and ASSP A10.48.
 
